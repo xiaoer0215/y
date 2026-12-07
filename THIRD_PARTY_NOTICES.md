@@ -1,13 +1,12 @@
-# Third-party notices
+# CC Switch
 
-## LobeHub model icons
-
-Model brand SVG assets in `src/assets/model-icons` are from
-`@lobehub/icons-static-svg` 1.95.1, https://github.com/lobehub/lobe-icons.
+The model discovery behavior in `src-tauri/src/model_fetch.rs` and the model
+selection UI are adapted from https://github.com/farion1231/cc-switch,
+revision f21e09449a11529341d2251c5ea19cb79e236d2d.
 
 MIT License
 
-Copyright (c) 2023 LobeHub
+Copyright (c) 2025 Jason Young
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

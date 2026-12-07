@@ -1,0 +1,11 @@
+{
+  "id": "yusr",
+  "enabled": true,
+  "productName": "Yusr.ai",
+  "userAgentName": "Yusr.ai",
+  "repository": "xiaoer0215/y",
+  "updaterPublicKey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDEzRTVBM0NBN0IzMEE4QUEKUldTcXFEQjd5cVBsRTVwVXhwcUZvWUxIeFRkYytPK080MkVjb2RZSWtPRzQ4QTZNd3ZURHFSb3cK",
+  "siteUrl": "https://www.yusr.ai",
+  "apiUrl": "https://www.yusr.ai",
+  "updateManifestUrl": "https://www.yusr.ai/downloads/yusr/latest.json"
+}

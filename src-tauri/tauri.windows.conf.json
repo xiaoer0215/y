@@ -4,18 +4,18 @@
     "windows": [
       {
         "label": "main",
-        "title": "Uocode Client",
+        "title": "Yusr.ai",
         "decorations": false,
         "shadow": true,
         "visible": true,
-        "width": 1400,
-        "height": 820,
+        "width": 1040,
+        "height": 680,
         "minWidth": 900,
         "minHeight": 600,
         "maximized": false
       }
     ]
   },
-  "productName": "Uocode Client",
-  "identifier": "com.uocode.helper"
+  "productName": "Yusr.ai",
+  "identifier": "com.xiaoer0215.yusr"
 }
